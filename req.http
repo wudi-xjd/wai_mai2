@@ -1,0 +1,8 @@
+GET http://localhost:8080/orders
+Content-Type: application/json
+
+{
+  "userId": 1003,
+  "amount": 88.50,
+  "remark": "少辣"
+}
